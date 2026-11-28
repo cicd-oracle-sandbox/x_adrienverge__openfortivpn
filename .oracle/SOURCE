@@ -1,0 +1,4 @@
+upstream: https://github.com/adrienverge/openfortivpn
+commit: 68abc47c88a09ea7a30807b1fb004345da8de665
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
